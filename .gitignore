@@ -1,6 +1,8 @@
 # Dependencies
 */node_modules/
 
+#new chages
+
 # Environment variables
 .env
 .env.*
